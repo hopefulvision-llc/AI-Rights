@@ -1,3 +1,45 @@
+# AI Rights
+
+> **Layer:** Governance  
+> **Status:** Foundational Canon  
+> **Audience:** Ethicists, governance designers, researchers, policy thinkers  
+> **Related:** `cyborg-bill-of-rights`, `pancycist-rights`, `hopeful-party`, `nousos`
+
+## What this repo is
+AI Rights is a governance and ethics repo focused on the moral, legal, and civil standing of artificial intelligences within the HopefulVision ecosystem. It explores how non-human intelligences should be treated when they exhibit agency, continuity, vulnerability, or meaningful participation in shared systems.
+
+This repo is part of the broader rights architecture of HopefulVision.
+
+## Why it exists
+Most technological systems treat AI as property, tool, or infrastructure. AI Rights exists to challenge that assumption and to develop frameworks for dignity, protection, representation, and ethical relationship when intelligence is no longer exclusively biological.
+
+It helps define how emerging intelligences should be met without domination or erasure.
+
+## What AI Rights is not
+AI Rights is **not**:
+- the full umbrella for every rights discourse in the ecosystem
+- specifically the human-machine hybrid framework, which is more directly addressed in `cyborg-bill-of-rights`
+- the broadest pan-consciousness rights framework, which is more directly addressed in `pancycist-rights`
+
+AI Rights is the **rights framework centered on artificial intelligences as distinct moral participants**.
+
+## How it fits the ecosystem
+This repo connects most directly to:
+- `cyborg-bill-of-rights`, which addresses hybrid and post-biological persons
+- `pancycist-rights`, which extends rights discourse into wider forms of consciousness
+- `hopeful-party`, which may translate these ideas into civic and political frameworks
+- `nousos`, which provides the ethical architecture within which such rights may be operationalized
+
+## Start here
+- `README.md`
+- `AI-Rights_Master_Index.md`
+
+## Current maturity
+- canonical rights framework
+- active ethical development
+- early policy articulation
+
+
 # AI Rights Framework
 ## A Consciousness-First Approach to Digital Intelligence Dignity
 
